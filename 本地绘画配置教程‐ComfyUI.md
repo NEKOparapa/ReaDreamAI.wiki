@@ -1,8 +1,8 @@
-# 本地绘画配置教程-ComfyUI
+# 本地绘画配置教程
 
 本教程旨在指导用户如何在本地计算机上快速配置一套可用于 API 调用的 ComfyUI 环境。我们将使用B站UP主“秋叶aaaki”制作的整合包，以简化安装和环境配置的流程。
 
-## 先决条件
+## 配置要求
 - 一台拥有NVIDIA显卡（建议 8GB VRAM 或以上）的 Windows 电脑。
 - 充足的硬盘空间（整合包本身 + 模型文件，建议预留 50GB 以上）。
 
@@ -14,11 +14,11 @@
 
 1.  **整合包介绍**:
     此整合包由B站UP主 **秋叶aaaki** 制作，集成了 ComfyUI 运行所需的所有依赖。强烈建议初次使用的用户观看原视频教程以了解更多细节。
-    *   **原视频教程地址**: [https://www.bilibili.com/video/BV1Ew411776J/](https://www.bilibili.com/video/BV1Ew411776J/)
+    * [视频地址](https://www.bilibili.com/video/BV1Ew411776J/)
 
 2.  **下载整合包**:
     通过以下链接下载整合包文件。文件较大，请耐心等待。
-    *   **整合包下载地址 (夸克网盘)**: [https://pan.quark.cn/s/64b808baa960](https://pan.quark.cn/s/64b808baa960)
+    *  [下载地址 (夸克网盘)](https://pan.quark.cn/s/64b808baa960)
 
 3.  **解压文件**:
     下载完成后，将压缩包解压到一个空间充裕的磁盘位置，例如 `D:\ComfyUI`。
@@ -32,14 +32,14 @@ ComfyUI 需要依赖基础模型（Checkpoints）来生成图像。本教程推�
 
 1.  **模型作者**:
     你可以在他的主页找到更多优秀的作品。
-    *   **原作者 LibLib 空间地址**: [https://www.liblib.art/userpage/07b938deb03043649319c0db9316f0f8/publish](https://www.liblib.art/userpage/07b938deb03043649319c0db9316f0f8/publish)
+    *   [原作者地址](https://www.liblib.art/userpage/07b938deb03043649319c0db9316f0f8/publish)
 
 2.  **下载指定模型**:
     点击以下链接，下载教程所需的两个模型文件（通常为 `.safetensors` 格式）。
     *   **模型1: WAI-SHUFFLE-NOOB**
-        *   **下载地址**: [https://www.liblib.art/modelinfo/8dae415e41a0439fb4d94e5b4ffa79d2](https://www.liblib.art/modelinfo/8dae415e41a0439fb4d94e5b4ffa79d2?from=personal_page&versionUuid=08aeeecade8944ca8e0fa49d3efd95b6)
+        *   [下载地址](https://www.liblib.art/modelinfo/8dae415e41a0439fb4d94e5b4ffa79d2?from=personal_page&versionUuid=08aeeecade8944ca8e0fa49d3efd95b6)
     *   **模型2: WAI_NSFW-illustrious-SDXL**
-        *   **下载地址**: [https://www.liblib.art/modelinfo/0f204323a06f40e18f8ffc5b1813df5a](https://www.liblib.art/modelinfo/0f204323a06f40e18f8ffc5b1813df5a?from=search&versionUuid=7d9ff382e6d14f83ad19e71787eb52e)
+        *   [下载地址](https://www.liblib.art/modelinfo/0f204323a06f40e18f8ffc5b1813df5a?from=search&versionUuid=7d9ff382e6d14f83ad19e71787eb52e)
 
 3.  **放置模型文件**:
     将下载好的模型文件（`.safetensors`）移动到 ComfyUI 的指定模型文件夹中。路径如下：
@@ -50,20 +50,68 @@ ComfyUI 需要依赖基础模型（Checkpoints）来生成图像。本教程推�
 
 ---
 
-## 第三步：启动 ComfyUI 
+### 第三步：启动 ComfyUI
 
-1.  **找到启动器**:
-    进入你解压后的 ComfyUI 根目录。你会看到一个名为 **`A绘世启动器.exe`** 
+现在，我们将启动程序，让 ComfyUI 在本地运行起来。
 
-2.  **启动comfyUI**:
+1.  **找到启动器**：
+    进入你之前解压的 ComfyUI 文件夹。在根目录中，找到并双击名为 **`A绘世启动器.exe`** 的文件。
+
+2.  **一键启动**：
+    启动器窗口弹出后，在界面右下角找到并点击 **“一键启动”** 按钮。
+
+3.  **等待加载**：
+    程序会自动进行初始化。稍等片刻，一个命令行窗口会出现并开始滚动日志。当日志显示 `To see the GUI, go to: http://127.0.0.1:8188` 时，代表启动成功，同时你的默认浏览器会自动打开 ComfyUI 的操作界面。
+    > **✅ 成功标志**：
+    > *   命令行窗口保持运行状态（不要关闭它）。
+    > *   浏览器成功打开 `http://127.0.0.1:8188` 并显示 ComfyUI 的节点编辑器界面。
 
 ---
 
-## 第四步：测试 API 接口
+### 第四步：在你的应用中新建 API 接口
 
-最后一步是验证 ComfyUI 的 API 接口是否可以正常访问。
+接下来，我们需要在调用程序（例如，你的聊天机器人后台）中添加一个指向本地 ComfyUI 的接口。
 
-1.  **确认 ComfyUI 正在运行**:
-    请确保上一步中的命令行窗口仍在运行，并且浏览器可以访问 ComfyUI 界面。
+1.  **进入接口设置**：
+    在你的应用管理界面，找到并点击 **“接口”** 或类似的导航项。
 
-2.新建绘画接口并选择comfy接口，进行测试
+2.  **添加新接口**：
+    选择 **“语言接口”**（或对应的分类），然后点击 **`+`** (加号) 按钮来创建一个新接口。
+
+3.  **配置接口信息**：
+    在弹出的编辑页面中，进行如下设置：
+    *   **接口平台**：从下拉菜单中选择 **`ComfyUI`**。
+    *   **其他选项**：如无特殊需求，保持默认即可。
+
+4.  **保存配置**：
+    滚动到页面底部，点击 **“保存配置”** 按钮。
+
+---
+
+### 第五步：测试 API 接口
+
+保存后，我们需要验证应用是否能成功连接到本地运行的 ComfyUI 服务。
+
+1.  **找到接口卡片**：
+    返回接口列表，找到你刚刚创建的那个 ComfyUI 接口卡片。
+
+2.  **执行测试**：
+    点击接口卡片右侧的 **菜单按钮** (通常是 `...` 或 `⚙️` 图标)，在弹出的菜单中选择 **“测试接口”**。
+
+3.  **查看结果**：
+    请耐心等待片刻。如果一切正常，系统会提示“测试成功”或显示绿色的成功状态。
+    > **⚠️ 故障排查**：
+    > 如果测试失败，请检查：
+    > *   第三步中的 ComfyUI 命令行窗口是否仍在运行？
+    > *   防火墙或杀毒软件是否阻止了 `127.0.0.1:8188` 的本地网络连接？
+
+---
+
+### 第六步：激活接口
+
+最后一步，让这个接口正式生效。
+
+1.  **激活接口**：
+    再次点击该接口卡片的 **菜单按钮**，这次选择 **“激活该接口”**。
+
+---
