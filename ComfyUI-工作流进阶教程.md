@@ -35,7 +35,7 @@
 
 最核心的四个节点：
 
-*[建议：此处可配一张标注了各个节点ID的基础工作流截图]*
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui进阶教程/基础核心节点.png">
 
 你可以在此基础上添加任意多的 LoRA、ControlNet 或其他节点，只要保证上述核心功能的节点存在即可。
 
@@ -58,7 +58,7 @@
     *   找到你用来输入**负面提示词**的 `CLIPTextEncode` 节点，记下它的 ID。
     *   找到控制**图像尺寸和数量**的 `EmptyLatentImage` 节点，记下它的 ID。
     
-    *[建议：此处可配一张标注了各个节点ID的基础工作流截图]*
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui进阶教程/节点id展示.png">
 
 3.  **确定字段名**：
     *   对于 `CLIPTextEncode` 节点，应用需要控制的是那个大的文本输入框，它的**字段名固定为 `text`**。
