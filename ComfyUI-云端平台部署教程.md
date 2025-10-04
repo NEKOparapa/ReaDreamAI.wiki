@@ -13,13 +13,17 @@
 
 ### 3. 配置 ComfyUI 环境
 
-- **进入 JupyterLab**: 在控制台的“容器实例”区域，找到你创建的实例，点击快捷工具中的 **`JupyterLab`** 入口。
+- **进入 JupyterLab**: 在你创建的实例，点击快捷工具中的 **`JupyterLab`** 入口。
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具入口.png">
 
 - **运行启动脚本**:
-    1. 在新打开的页面中，系统会默认打开 `启动.ipynb`页面。
-    2. 选中第一个代码单元格，点击页面上方的 **`运行`** (▶️) 按钮。
-    3. 接着点击运行后显示的界面中按钮：`启动 ComfyUI`。
+
+    在新打开的页面中，系统会默认打开 `启动.ipynb`页面。
+
+    1. 第一步：选中第一个代码单元格
+    2. 第二步：点击页面上方的 **`运行`** (▶️) 按钮。
+    3. 第三步：点击运行后显示的界面中按钮：`启动 ComfyUI`。
+
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/运行启动脚本.png">
 
 - **确认启动**: 当日志中出现以下信息时，表示 ComfyUI 已成功启动：
@@ -31,7 +35,7 @@
 
 - **打开工具箱**:
     1. 在 JupyterLab 页面上方，切换到 **`工具箱.ipynb`** 标签页。
-    2. 选中并 **`运行`** (▶️) 以下代码来启动下载工具 UI：
+    2. 选中下面代码段，并点击 **`运行`** (▶️) 来启动下载工具 UI：
        ```python
        import os
        os.chdir("/root/LaunchTool311")
