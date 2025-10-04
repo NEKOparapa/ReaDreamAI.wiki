@@ -5,17 +5,23 @@
 
 ### 2. 创建 ComfyUI 实例
 
-- **访问镜像**: 打开 [ComfyUI 镜像页面](https://www.codewithgpu.com/i/comfyanonymous/ComfyUI/ComfyUI_2024)。
+- **访问镜像**: 打开 [ComfyUI 社区镜像页面](https://www.codewithgpu.com/i/comfyanonymous/ComfyUI/ComfyUI_2024)。
 - **一键创建**: 点击页面右侧的 **`AutoDL创建实例`** 按钮。
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/克隆实例.png">
+
 - **启动实例**: 在跳转后的页面中，点击 **`立即创建`** 并 **`开机`**。系统会自动进入控制台页面，等待实例启动完成。
 
 ### 3. 启动 ComfyUI 环境
 
 - **进入 JupyterLab**: 在控制台的“容器实例”区域，找到你创建的实例，点击快捷工具中的 **`JupyterLab`** 入口。
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具入口.png">
+
 - **运行启动脚本**:
     1. 在新打开的 JupyterLab 页面中，系统会默认打开 `LaunchTool.ipynb`。
     2. 选中第一个代码单元格，点击页面上方的 **`运行`** (▶️) 按钮。
     3. 接着选中并运行第二个代码单元格（启动 ComfyUI 的代码）。
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/运行启动脚本.png">
+
 - **确认启动**: 当日志中出现以下信息时，表示 ComfyUI 已成功启动：
   ```
   To see the GUI go to: http://127.0.0.1:6006
@@ -31,6 +37,8 @@
        os.chdir("/root/LaunchTool311")
        %run to_tool_box
        ```
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具箱.png">
+
 - **使用下载器**:
     1. 在运行后出现的 UI 界面中，点击 **`下载器`**。
     2. 选择 **`Autodl-Force`** 社区模型下载。
