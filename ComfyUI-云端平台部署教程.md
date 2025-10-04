@@ -71,5 +71,5 @@
     4. 此时，在浏览器中访问 `http://127.0.0.1:6006` 即可打开 ComfyUI 界面。
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/ssh代理.jpg">
 
-### 后续使用
+### 6. 后续使用
 之后在软件的视频接口中，创建comfyui的接口，并进行测试。再次使用该平台时，只需要开机，并使用AutoDL-SSH-Tools工具进行代理端口即可。
