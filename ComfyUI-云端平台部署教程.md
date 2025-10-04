@@ -17,9 +17,9 @@
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具入口.png">
 
 - **运行启动脚本**:
-    1. 在新打开的 JupyterLab 页面中，系统会默认打开 `LaunchTool.ipynb`。
+    1. 在新打开的页面中，系统会默认打开 `启动.ipynb`页面。
     2. 选中第一个代码单元格，点击页面上方的 **`运行`** (▶️) 按钮。
-    3. 接着选中并运行第二个代码单元格（启动 ComfyUI 的代码）。
+    3. 接着点击运行后显示的界面中按钮：`启动 ComfyUI`。
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/运行启动脚本.png">
 
 - **确认启动**: 当日志中出现以下信息时，表示 ComfyUI 已成功启动：
@@ -27,7 +27,7 @@
   To see the GUI go to: http://127.0.0.1:6006
   ```
 
-### 4. 下载 Wan 2.2 模型
+### 4. 下载 Wan 2.2 相关模型
 
 - **打开工具箱**:
     1. 在 JupyterLab 页面上方，切换到 **`工具箱.ipynb`** 标签页。
@@ -37,12 +37,11 @@
        os.chdir("/root/LaunchTool311")
        %run to_tool_box
        ```
-> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具箱.png">
 
 - **使用下载器**:
     1. 在运行后出现的 UI 界面中，点击 **`下载器`**。
-    2. 选择 **`Autodl-Force`** 社区模型下载。
-    3. 根据下表，分次填入模型链接和对应的下载路径，并点击 **`下载`** 按钮。
+    2. 选择 `Autodl-Force 社区模型下载`工具页。
+    3. 根据下表，分次填入模型链接和对应的下载路径，并依次点击 **`下载`** 按钮。
 
 | 模型类型       | 下载链接                                                                 | 下载到     | 文件数量 |
 |----------------|--------------------------------------------------------------------------|--------------|----------|
@@ -50,6 +49,8 @@
 | **文本编码器** | `nahz202/Wan_2.2_Repackaged/umt5_xxl_fp8_e4m3fn_scaled.safetensors`      | `text_encoders模型` | 1 个     |
 | **VAE**        | `nahz202/Wan_2.2_Repackaged/wan_2.1_vae.safetensors`                      | `vae模型`        | 1 个     |
 | **LoRA**       | `nahz202/Wan_2.2_Repackaged/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors`<br>`nahz202/Wan_2.2_Repackaged/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors` | `LoRA`       | 2 个     |
+
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具箱.png">
 
 > **注意**: Checkpoints 和 LoRA 模型包含多个文件，请确保将两个链接都填入下载框中（换行分隔）。
 
