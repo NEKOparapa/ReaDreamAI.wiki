@@ -72,4 +72,9 @@
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/ssh代理.jpg">
 
 ### 6. 后续使用
-之后在软件的视频接口中，创建comfyui的接口，并进行测试。再次使用该平台时，只需要开机，并使用AutoDL-SSH-Tools工具进行代理端口即可。
+
+- **工作流**:
+    - 下载压缩包并解压，将工作流拖入comfyui界面，即可使用 [点击下载 wan2.2工作流](https://pan.baidu.com/s/1RzEXK7JjMDj6KxGv6IYCKg?pwd=cqnt)
+
+- **使用说明**:
+    - 之后在软件的视频接口中，创建comfyui的接口，并进行测试。再次使用该平台时，只需要开机，并使用AutoDL-SSH-Tools工具进行代理端口即可。
