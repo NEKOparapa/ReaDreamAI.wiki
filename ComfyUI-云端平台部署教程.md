@@ -63,7 +63,7 @@
 - **使用方法 (仅限 Windows)**:
     1. 下载后解压文件。
     2. 双击运行 `AutoDL.exe`。
-    3. 工具会自动完成 SSH 隧道配置。
+    3. 进入控制台的实例详情页，获取账号与密码。
     4. 此时，在浏览器中访问 `http://127.0.0.1:6006` 即可打开 ComfyUI 界面。
+> <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/ssh代理.jpg">
 
-🎉 恭喜！现在你可以开始使用 ComfyUI 和 Wan 2.2 模型进行创作了。
