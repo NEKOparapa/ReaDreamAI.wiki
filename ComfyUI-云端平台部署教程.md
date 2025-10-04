@@ -11,7 +11,7 @@
 
 - **启动实例**: 在跳转后的页面中，点击 **`立即创建`** 并 **`开机`**。系统会自动进入控制台页面，等待实例启动完成。
 
-### 3. 启动 ComfyUI 环境
+### 3. 配置 ComfyUI 环境
 
 - **进入 JupyterLab**: 在控制台的“容器实例”区域，找到你创建的实例，点击快捷工具中的 **`JupyterLab`** 入口。
 > <img src="https://raw.githubusercontent.com/NEKOparapa/ReaDreamAI/main/resource/comfyui云端教程/工具入口.png">
