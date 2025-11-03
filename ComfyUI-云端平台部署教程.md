@@ -49,7 +49,7 @@
 
 | 模型类型       | 下载链接                                                                 | 下载到     | 文件数量 |
 |----------------|--------------------------------------------------------------------------|--------------|----------|
-| **检查点**     | `nahz202/Wan_2.2_Repackaged/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors`<br>`nahz202/Wan_2.2_Repackaged/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors` | `checkpoints模型` | 2 个     |
+| **检查点**     | `nahz202/Wan_2.2_Repackaged/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors`<br>`nahz202/Wan_2.2_Repackaged/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors` | `unet模型` | 2 个     |
 | **文本编码器** | `nahz202/Wan_2.2_Repackaged/umt5_xxl_fp8_e4m3fn_scaled.safetensors`      | `text_encoders模型` | 1 个     |
 | **VAE**        | `nahz202/Wan_2.2_Repackaged/wan_2.1_vae.safetensors`                      | `vae模型`        | 1 个     |
 | **LoRA**       | `nahz202/Wan_2.2_Repackaged/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors`<br>`nahz202/Wan_2.2_Repackaged/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors` | `LoRA`       | 2 个     |
